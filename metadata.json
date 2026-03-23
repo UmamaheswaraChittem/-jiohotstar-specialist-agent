@@ -1,0 +1,9 @@
+{
+  "name": "JioHotstar Specialist Agent",
+  "description": "Specialized entertainment concierge for JioHotstar merger transitions, mobile-to-TV app linking, and OTT plan eligibility.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
